@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lalit Mittal — Python with Gen AI Daily Internship Diary (Aug–Dec 2026)</title>
+  <meta name="description" content="88-day weekday internship daily diary of Lalit Mittal (@lalit-mittal49) covering the Python with Gen AI curriculum at NetSquare Softwares from 2 August 2026 to 2 December 2026 (excluding Saturdays and Sundays)." />
+  <meta name="keywords" content="Lalit Mittal, lalit-mittal49, Python with Gen AI, Internship Daily Diary, NetSquare Softwares, LangChain, RAG, FastAPI, Fine-Tuning, Agentic AI" />
+  <meta name="author" content="Lalit Mittal" />
+  <link rel="canonical" href="https://lalit-mittal49.github.io/python-genai-daily-diary/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Python with Gen AI — Daily Internship Diary | Lalit Mittal" />
+  <meta property="og:description" content="88 weekday entries (2 Aug 2026 – 2 Dec 2026, excluding Saturdays & Sundays) across 15 Python, NLP, LLM, RAG, Agentic AI, and Deployment modules." />
+  <meta property="og:url" content="https://lalit-mittal49.github.io/python-genai-daily-diary/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Python with Gen AI — Daily Internship Diary",
+    "url": "https://lalit-mittal49.github.io/python-genai-daily-diary/",
+    "author": {
+      "@type": "Person",
+      "name": "Lalit Mittal",
+      "url": "https://lalit-mittal49.github.io/",
+      "sameAs": [
+        "https://github.com/lalit-mittal49",
+        "https://www.linkedin.com/in/mittal-lalit"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <div class="nav-brand">
+        <a href="https://lalit-mittal49.github.io/" class="brand">Lalit Mittal</a>
+        <span class="sep">/</span>
+        <span class="sub-brand">Daily Diary</span>
+      </div>
+      <div class="nav-links">
+        <a href="#syllabus">Syllabus Matrix</a>
+        <a href="#diary">Daily Entries</a>
+        <a href="https://github.com/lalit-mittal49/python-genai-daily-diary" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <button id="printBtn" class="btn btn-sm" type="button">Print / PDF</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">NetSquare Softwares · Python with Gen AI Internship</p>
+      <h1>Daily Engineering Diary</h1>
+      <p class="lead">
+        Structured daily log for <strong>Lalit Mittal</strong> (<code>@lalit-mittal49</code>) covering all 26 syllabus weeks across
+        <strong>88 active weekdays</strong> from <strong>2 August 2026</strong> to <strong>2 December 2026</strong>.
+        <span class="weekend-note">Saturdays &amp; Sundays excluded (2 Aug 2026 is a Sunday, so Day 01 starts Mon, 03 Aug 2026).</span>
+      </p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-val" id="statDays">88</span>
+          <span class="stat-label">Working Days (Mon–Fri)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-val">15</span>
+          <span class="stat-label">Syllabus Modules (Wk 1–26)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-val">03 Aug – 02 Dec</span>
+          <span class="stat-label">Active Log Window (2026)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-val">0</span>
+          <span class="stat-label">Weekend Entries</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="syllabus" class="section">
+      <div class="section-head row-between">
+        <div>
+          <h2>Syllabus Overview Matrix</h2>
+          <p>Click any module row to filter the daily entries below.</p>
+        </div>
+        <button id="toggleSyllabusBtn" class="btn btn-outline btn-sm" type="button" aria-expanded="true">Collapse Matrix</button>
+      </div>
+      <div id="syllabusWrapper" class="table-wrap">
+        <table class="syllabus-table">
+          <thead>
+            <tr>
+              <th>Week</th>
+              <th>Module</th>
+              <th>Date Range</th>
+              <th>Days</th>
+              <th>Key Outcomes</th>
+              <th>Assessment</th>
+            </tr>
+          </thead>
+          <tbody id="syllabusBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="diary" class="section">
+      <div class="section-head">
+        <h2>Daily Log Entries</h2>
+        <p id="resultCount">Showing 88 of 88 working days</p>
+      </div>
+
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search topic, date, tool, deliverable (e.g. LangChain, FAISS, LoRA, FastAPI)..." aria-label="Search daily entries" />
+        <select id="monthFilter" aria-label="Filter by month">
+          <option value="all">All Months (Aug–Dec 2026)</option>
+          <option value="2026-08">August 2026 (21 days)</option>
+          <option value="2026-09">September 2026 (22 days)</option>
+          <option value="2026-10">October 2026 (22 days)</option>
+          <option value="2026-11">November 2026 (21 days)</option>
+          <option value="2026-12">December 2026 (2 days)</option>
+        </select>
+        <select id="moduleFilter" aria-label="Filter by syllabus module">
+          <option value="all">All Modules (Week 1–26)</option>
+        </select>
+        <label class="checkbox-pill">
+          <input id="assessmentOnly" type="checkbox" />
+          <span>Assessments Only</span>
+        </label>
+        <div class="view-toggle" role="group" aria-label="View mode">
+          <button id="cardViewBtn" class="btn btn-sm active" type="button">Cards</button>
+          <button id="tableViewBtn" class="btn btn-sm" type="button">Table</button>
+        </div>
+        <button id="resetBtn" class="btn btn-outline btn-sm" type="button">Reset</button>
+      </div>
+
+      <div id="entriesContainer" class="entries-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      &copy; 2026 Lalit Mittal &middot;
+      <a href="https://lalit-mittal49.github.io/">Portfolio</a> &middot;
+      <a href="https://github.com/lalit-mittal49">GitHub (@lalit-mittal49)</a> &middot;
+      <a href="https://github.com/lalit-mittal49/python-genai-daily-diary/blob/main/DAILY_DIARY.md">Markdown Version</a>
+    </p>
+  </footer>
+
+  <script src="diary-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

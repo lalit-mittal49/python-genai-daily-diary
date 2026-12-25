@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lalit-mittal49.github.io/python-genai-daily-diary/sitemap.xml
